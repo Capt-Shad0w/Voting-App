@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "284265056395",
+    "project_id": "votingapp-eff8e",
+    "storage_bucket": "votingapp-eff8e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:284265056395:android:18f6274724edae0e246c8e",
+        "android_client_info": {
+          "package_name": "com.example.votingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5cmirjKQRkT-s6U8zl6elXN9D-wZdNQ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

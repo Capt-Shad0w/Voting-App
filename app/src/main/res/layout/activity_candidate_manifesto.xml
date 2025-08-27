@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/app"
+    android:gravity="center"
+    android:padding="16dp">
+
+    <!-- Candidate Name -->
+    <TextView
+        android:id="@+id/candidateNameTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Candidate Name"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#6200EE"
+    android:layout_marginBottom="8dp"/>
+
+    <!-- Candidate Manifesto -->
+    <TextView
+        android:id="@+id/candidateManifestoTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Manifesto"
+        android:textSize="18sp"
+        android:textColor="#D32F2F"
+    android:layout_marginBottom="16dp"
+    android:paddingStart="8dp"
+    android:paddingEnd="8dp"
+    android:gravity="center"/>
+
+    <!-- Vote Button -->
+    <Button
+        android:id="@+id/voteButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Vote"
+        android:textSize="18sp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#00FFFF"
+        android:textColor="@color/black"
+    android:paddingStart="32dp"
+    android:paddingEnd="32dp"
+    android:paddingTop="12dp"
+    android:paddingBottom="12dp"
+    android:elevation="4dp"/>
+
+</LinearLayout>
